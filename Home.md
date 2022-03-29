@@ -1,6 +1,6 @@
 Welcome to the Parqueadero wiki!
 
-Esta aplicación se construye para el registro para el parqueadero de 30 motos tanto a la entrada como a la salida.  
+Esta aplicación se construye para la gestión de un Parqueadero. Se cuenta con 30 espacios para parqueo de motos. Se desea registrar la entrada y salida de las motos. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa. .  
 
 La aplicación es versión Stand-alone que gestiona el parqueadero. 
 
