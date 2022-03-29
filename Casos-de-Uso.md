@@ -3,16 +3,15 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
-| Datos salida| N/A |
+| Autor | Nataly - 29-03-22 |
+| Nombre | Registro Parqueadero |
+| Descripción | Hacer un registro para un parqueadero con los siguientes datos placa, identificación y fecha, hora de ingreso y para la salida es la placa. |
+| Datos entrada| Placa, fecha y hora de ingreso. |
+| Datos salida| Placa |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|
 
 ## Flujo
 
@@ -28,4 +27,4 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de resgistro|
+|  | 3.3. Volver a la pantalla de Resgistro|
