@@ -5,8 +5,8 @@
 | -----| ---- |
 | Autor | Nataly - 29-03-22 |
 | Nombre | Registro Parqueadero |
-| Descripción | Hacer un registro para un parqueadero con los siguientes datos placa, identificación y fecha, hora de ingreso y para la salida es la placa. |
-| Datos entrada| Placa, fecha y hora de ingreso. |
+| Descripción | Hacer un registro para un parqueadero para el ingreso y salida de 30 motos. |
+| Datos entrada| Identificación, placa, fecha y hora de ingreso. |
 | Datos salida| Placa |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
