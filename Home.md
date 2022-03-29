@@ -7,4 +7,4 @@ La aplicación es versión Stand-alone que gestiona el parqueadero.
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| Base de datos |SqLite|
+
